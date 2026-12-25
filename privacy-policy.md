@@ -1,0 +1,53 @@
+---
+title: Privacy Policy – Vitals Sheet
+---
+
+# Privacy policy: Vitals Sheet
+
+*Last updated: December 25, 2026*
+
+Vitals Sheet creates reports from the data in the Apple Health app on your device. We do not collect any data. The app has no
+account, no server, no advertising, no analytics and no third-party code, and it makes no network connections.
+
+## What the app reads
+
+Only the types you allow, for all cards at once or for one card at a time:
+
+- Blood pressure: systolic and diastolic blood pressure
+- Heart: heart rate, resting heart rate, heart rate variability
+- Weight: weight, body fat percentage
+- Sleep: sleep analysis
+- Blood glucose: blood glucose, including the meal mark
+- Activity: steps, walking and running distance, exercise minutes, active energy
+
+The report also names the app or type of device that saved each value. The app never writes to the Apple Health app.
+
+You can change what the app may read at any time: Settings, Apps, Health, Data Access & Devices.
+
+## What the app stores
+
+- Your name, visit date, notes, questions, templates and settings are stored only on your device, in an encrypted file that cannot be
+  read while the device is locked. The file is left out of iCloud and computer backups, so it does not move to a new device.
+- Health values are not stored. They are read again each time. One exception is up to you: a suggested question that you add
+  to your doctor visit can contain a value, such as an average, and is stored with your questions.
+- Trends, patterns, estimates and suggestions are calculated on your device and not stored.
+- The PDF and CSV files are temporary. The app deletes them when you leave the preview or next open the app.
+
+## When data leaves your device
+
+Only when you share or save a report yourself, with the share sheet or a shortcut you made. What happens to the file then
+depends on the app or person you chose. A PDF or CSV file is not encrypted, so choose carefully how you send it.
+
+Health data is never used for advertising, marketing or data mining, and never sold.
+
+## Deleting data
+
+Delete the text in the app, or delete the app. Both remove the data from your device.
+
+## Children
+
+The app does not knowingly collect data from anyone, including children.
+
+## Contact
+
+Dan Manolache, danmanolac@gmail.com
