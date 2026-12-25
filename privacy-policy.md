@@ -6,7 +6,8 @@ title: Privacy Policy – Vitals Sheet
 
 *Last updated: December 25, 2026*
 
-Vitals Sheet creates reports from the data in the Apple Health app on your device. We do not collect any data. The app has no
+Vitals Sheet creates reports from the data in the Apple Health app on your iPhone or iPad, or on a Mac from a file you exported
+from the Health app. We do not collect any data. The app has no
 account, no server, no advertising, no analytics and no third-party code, and it makes no network connections.
 
 ## What the app reads
@@ -28,8 +29,11 @@ You can change what the app may read at any time: Settings, Apps, Health, Data A
 
 - Your name, visit date, notes, questions, templates and settings are stored only on your device, in an encrypted file that cannot be
   read while the device is locked. The file is left out of iCloud and computer backups, so it does not move to a new device.
-- Health values are not stored. They are read again each time. One exception is up to you: a suggested question that you add
+- On iPhone and iPad, health values are not stored. They are read again each time. One exception is up to you: a suggested question that you add
   to your doctor visit can contain a value, such as an average, and is stored with your questions.
+- On a Mac, which has no Apple Health, you can open a file that you exported from the Health app on your iPhone. The app reads it on
+  your Mac and keeps the values it needs in a file of its own, left out of backups, until you delete them in the app or choose a newer
+  export. The exported file itself is not changed or copied; delete it yourself when you no longer need it.
 - Trends, patterns, estimates and suggestions are calculated on your device and not stored.
 - The PDF and CSV files are temporary. The app deletes them when you leave the preview or next open the app.
 
@@ -42,7 +46,8 @@ Health data is never used for advertising, marketing or data mining, and never s
 
 ## Deleting data
 
-Delete the text in the app, or delete the app. Both remove the data from your device.
+Delete the text in the app, or delete the app. On iPhone and iPad, both remove the data from your device. On a Mac, delete the
+imported health data and your text in the app before you delete the app, because macOS can keep the files of a deleted app.
 
 ## Children
 

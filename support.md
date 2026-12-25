@@ -25,6 +25,10 @@ method would have been on your past data, and shows that as the range. It cannot
 
 **A long report shows weeks instead of single entries.** Turn on "List every entry", or use the CSV file.
 
+**How do I use it on a Mac?** The Mac has no Apple Health. On your iPhone, open the Health app, tap your picture at the top and
+choose Export All Health Data. Send the file to your Mac, for example with AirDrop, and choose it in Vitals Sheet. The data is
+a copy: export again for newer values.
+
 **The shortcut fails.** Create that type of report once in the app, so iOS can ask for access, and unlock the device.
 
 Contact: danmanolac@gmail.com
