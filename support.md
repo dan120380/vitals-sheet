@@ -30,7 +30,19 @@ choose Export All Health Data. Send the file to your Mac, for example with AirDr
 a copy: export again for newer values.
 
 **The shortcut fails.** Create that type of report once in the app, so iOS can ask for access, and unlock the device.
+With the app lock turned on, reports can only be created in the app.
+
+**How do I add the widget?** Touch and hold an empty place on the Home Screen, tap Edit and Add Widget, and choose Vitals Sheet.
+Touch and hold the widget and tap Edit Widget to choose what it shows. It can also be added to the Lock Screen. A tap on it opens
+that page in the app.
+
+**The widget shows "No data in the last 14 days".** Open the app once and allow that type of data. The widget shows values of the
+last two weeks. With the app lock turned on, the widget shows no values on purpose.
+
+**What is a target?** A number you type yourself, for example one your doctor gave you. The app counts how many of your values are
+inside it and draws it in the chart and in the report. The app has no limits of its own and does not say whether a value is good or bad.
+
+**I turned on the app lock and Face ID does not work.** Tap Unlock and use the passcode of your device instead. If the device has
+no passcode any more, the app opens without asking.
 
 Contact: danmanolac@gmail.com
-
-See also the [Privacy Policy](privacy-policy.html).
